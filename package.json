@@ -1,0 +1,12 @@
+{
+  "name": "ai-learning-assistant-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node dev.mjs",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend/ai-learning-assistant run dev",
+    "build": "npm --prefix frontend/ai-learning-assistant run build"
+  }
+}
