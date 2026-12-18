@@ -42,42 +42,65 @@ AI_Learning_Assistant_App/
 ├── dev.mjs
 ├── package.json
 └── README.md
-🚀 Getting Started
-Prerequisites
-Node.js (v18+ recommended)
+```
 
-MongoDB (local instance or MongoDB Atlas URI)
+## 🚀 Getting Started
 
-Google Gemini API Key
+### Prerequisites
 
+- **Node.js** (v18+ recommended)
+- **MongoDB** (local instance or MongoDB Atlas URI)
+- **Google Gemini API Key**
+
+### 1. Clone the Repository
+
+```bash
 git clone [https://github.com/13163aditya/AI_Learning_Assistant_App.git](https://github.com/13163aditya/AI_Learning_Assistant_App.git)
 cd AI_Learning_Assistant_App
+```
+
+### 2. Backend Setup
+
+```bash
 cd backend
 npm install
+```
 
-Create a backend/.env file based on backend/.env.example:
+Create a `backend/.env` file based on `backend/.env.example`:
 
-Code snippet
+```env
 PORT=8000
 MONGODB_URI=your_mongodb_connection_string
 JWT_SECRET=your_jwt_secret_key
-GEMINI_API_KEY=
+GEMINI_API_KEY=your_gemini_api_key
+```
 
 Start the backend development server:
 
-Bash
+```bash
 npm run dev
+```
 
-Frontend Setup
+### 3. Frontend Setup
+
 Open a new terminal window and run:
 
-Bash
+```bash
 cd frontend/ai-learning-assistant
 npm install
 npm run dev
-The frontend will run at http://localhost:5173 and connect to the backend at http://localhost:8000.
-4. Quick Start (Root Script)
-Since the root directory includes dev.mjs and package.json, after installing dependencies in both backend and frontend/ai-learning-assistant, you can also inspect your root package.json scripts to run them concurrently if configured.
+```
 
-🔒 Security Note
-Never commit your .env files or API keys to GitHub. Ensure .env and node_modules/ are listed in your .gitignore.
+The frontend will run at `http://localhost:5173` and connect to the backend at `http://localhost:8000`.
+
+### 4. Quick Start (Root Script)
+
+Since the root directory includes `dev.mjs` and `package.json`, after installing dependencies in both `backend` and `frontend/ai-learning-assistant`, you can also inspect your root `package.json` scripts to run them concurrently if configured.
+
+## 🔒 Security Note
+
+Never commit your `.env` files or API keys to GitHub. Ensure `.env` and `node_modules/` are listed in your `.gitignore`.
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
